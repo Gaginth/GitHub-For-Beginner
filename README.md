@@ -1,1 +1,1 @@
-# GitHub-For-Beginner
+Thanks for joining everyone
